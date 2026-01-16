@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+.env
+
+# Virtual env / system folders
+pip/
+python/
+django/
+django-admin
+code/
+cd/
+
+# Random version folders
+0.*
+3.*
+25.*
+
+# VS Code
+.vscode/
